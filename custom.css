@@ -292,7 +292,7 @@ body {
   bottom: -45%;
   right: 0;
   width: 40%;
-  background-color: transparent; /* Completely transparent as requested */
+  background-color: rgba(0, 0, 0, 0.55);
   padding: 35px 10px;
   z-index: 10;
 }
@@ -728,7 +728,7 @@ body {
 .cta-section {
   background:
     linear-gradient(rgba(7, 22, 44, 0.92), rgba(7, 22, 44, 0.92)),
-    url("./img/about.webp") no-repeat center center;
+    url("./img/about-cta.webp") no-repeat center center;
   background-size: cover;
   color: var(--light-text);
   padding: 100px 0;
@@ -952,6 +952,10 @@ body.faq-page .navbar.scrolled {
   font-size: 1.02rem;
   line-height: 1.65;
 }
+.service-detail-alt .service-detail-copy,
+.process-section .process-node p {
+  color: #5a6268;
+}
 .service-detail-copy p:last-child {
   margin-bottom: 0;
 }
@@ -1048,10 +1052,17 @@ a.area-list-item {
     border: 2px solid #fff;
   }
   body {
-    padding-bottom: 78px;
+    padding-bottom: 168px;
   }
   .whatsapp-float {
     bottom: 92px;
+  }
+  .faq-item {
+    padding-right: 78px;
+  }
+  .footer-bottom {
+    padding-right: 78px;
+    padding-left: 16px;
   }
 }
 .navbar .dropdown-menu {
