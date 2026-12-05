@@ -32,7 +32,7 @@ body {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: var(--secondary-color);
+  color: #5c3d00;
   font-weight: 700;
   display: inline-block;
   margin-bottom: 8px;
@@ -206,7 +206,7 @@ body {
   position: relative;
   background:
     linear-gradient(rgba(7, 22, 44, 0.642), rgba(7, 22, 44, 0.642)),
-    url("./img/hero-bg.png") no-repeat center center;
+    url("./img/hero-bg.webp") no-repeat center center;
   background-size: cover;
   display: flex;
   align-items: center;
@@ -386,11 +386,13 @@ body {
   text-align: center;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
-.about-experience-badge h3 {
+.about-experience-badge .experience-years {
   font-size: 2.5rem;
   font-weight: 800;
   margin-bottom: 0;
   line-height: 1;
+  text-transform: none;
+  letter-spacing: 0;
 }
 .about-experience-badge p {
   font-size: 0.8rem;
@@ -526,7 +528,7 @@ body {
 .portfolio-wrapper:hover .portfolio-overlay {
   opacity: 1;
 }
-.portfolio-info h4 {
+.portfolio-overlay-title {
   color: var(--light-text);
   font-size: 0.8rem;
   font-weight: 400;
@@ -644,7 +646,7 @@ body {
   align-items: center;
   justify-content: center;
 }
-.process-node h4 {
+.process-node h3 {
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--primary-color);
@@ -664,41 +666,6 @@ body {
   .process-node {
     margin-bottom: 40px;
   }
-}
-
-/* Testimonials Section */
-.testimonials-section {
-  padding: 50px 0;
-}
-.testimonial-card {
-  background-color: #ffffff;
-  border-radius: 4px;
-  padding: 35px;
-  box-shadow: var(--card-shadow);
-  height: 100%;
-  border: 1px solid #f1f1f1;
-}
-.testimonial-stars {
-  color: var(--secondary-color);
-  margin-bottom: 15px;
-  font-size: 0.9rem;
-}
-.testimonial-text {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  font-style: italic;
-  margin-bottom: 20px;
-}
-.testimonial-author h5 {
-  font-size: 1rem;
-  font-weight: 600;
-  margin-bottom: 2px;
-  color: var(--primary-color);
-}
-.testimonial-author p {
-  font-size: 0.8rem;
-  color: var(--gray-text);
-  margin-bottom: 0;
 }
 
 /* Service Areas Section */
@@ -892,7 +859,7 @@ footer {
     width: 55px;
     height: 55px;
     font-size: 28px;
-    bottom: 20px;
+    bottom: 92px;
     right: 20px;
   }
 }
