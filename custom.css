@@ -215,9 +215,9 @@ body {
   padding-bottom: 140px; /* Space for absolute desktop counter box */
 }
 .hero-badge {
-  background-color: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  color: #ffffff;
+  background-color: rgba(252, 163, 17, 0.15);
+  border: 1px solid #fca311;
+  color: #fca311;
   padding: 6px 18px;
   border-radius: 50px;
   display: inline-block;
@@ -928,7 +928,7 @@ body.faq-page .navbar.scrolled {
 .hero-tagline {
   font-size: 1.35rem;
   font-weight: 600;
-  color: #f3f4f6;
+  color: var(--secondary-color);
   margin: -6px 0 14px;
 }
 .service-card h3 a {
